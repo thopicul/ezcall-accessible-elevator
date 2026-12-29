@@ -55,7 +55,7 @@ EzCall is an electromechanical accessibility prototype designed to automatically
 
 ## Demonstration
 
-[Watch the demonstration video](INSERT_VIDEO_LINK)
+[Watch the demonstration video](videos/final_presentation.md)
 
 ## Project Context
 
