@@ -47,11 +47,11 @@ EzCall is an electromechanical accessibility prototype designed to automatically
 
 ## CAD Design
 
-![CAD Assembly](images/final_isometric.png)
+![CAD Assembly](images/final_isometric.md)
 
 ## Final Prototype
 
-![Physical Prototype](images/final_prototype.png)
+![Physical Prototype](images/final_prototype.md)
 
 ## Demonstration
 
